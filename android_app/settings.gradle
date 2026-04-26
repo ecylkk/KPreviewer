@@ -1,0 +1,16 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.setFailOnVersionConflict()
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "HTML预览器"
+include ':app'
